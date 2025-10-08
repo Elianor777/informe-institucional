@@ -1,0 +1,1 @@
+streamlitpandasnumpymatplotlibdocxtplpython-docxPillowopenpyxlxlrd
